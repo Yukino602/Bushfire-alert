@@ -12,7 +12,7 @@ We find current bushfire websites messy and hard to use. We want to make the inf
 
 ## Status
 
-We are just starting. There is no trained model, working website or alert system yet.
+We are just starting. There is a placeholder web page, but no trained model or alert system yet.
 
 ## Plan
 
@@ -41,4 +41,41 @@ git clone https://github.com/Yukino602/Bushfire-alert.git
 cd Bushfire-alert
 ```
 
-There is nothing to run yet. We will add steps here as we build each part.
+You need **Node 22** and **Python 3.14**.
+
+### Website
+
+```
+cd frontend
+npm ci
+npm run dev
+```
+
+Open the link it prints. You will see a placeholder page.
+
+To check the website code:
+
+```
+npm run typecheck
+npm run build
+```
+
+### Python
+
+Run these from the main project folder in PowerShell:
+
+```
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements-dev.txt
+.venv\Scripts\python -m ruff check .
+.venv\Scripts\python -m ruff format --check .
+.venv\Scripts\python -m pytest
+```
+
+On Mac or Linux, use `.venv/bin/python` instead.
+
+## Automatic checks
+
+GitHub runs these same checks on every push and pull request. The steps are in `.github/workflows/ci.yml`.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how we work together.
