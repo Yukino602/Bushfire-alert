@@ -29,3 +29,7 @@ data/processed/*
 Thumbs.db
 .vscode/
 .idea/
+
+# Python tool caches
+.pytest_cache/
+.ruff_cache/
