@@ -1,0 +1,31 @@
+# Downloaded packages
+node_modules/
+
+# Website build output
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Passwords and keys
+.env
+.env.*
+!.env.example
+
+# Large data files (keep the folders, skip their contents)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Trained models
+*.pkl
+*.joblib
+
+# Computer and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
