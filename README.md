@@ -56,6 +56,7 @@ Open the link it prints. You will see a placeholder page.
 To check the website code:
 
 ```
+npm run format:check
 npm run typecheck
 npm run build
 ```
@@ -76,6 +77,10 @@ On Mac or Linux, use `.venv/bin/python` instead.
 
 ## Automatic checks
 
-GitHub runs these same checks on every push and pull request. The steps are in `.github/workflows/ci.yml`.
+To fix website formatting, run `npm run format` in `frontend`. To fix Python formatting, run `.venv\Scripts\python -m ruff format .` in the main folder.
+
+GitHub runs these checks on every push and pull request. It also checks packages for known security problems. CodeQL scans pull requests and `main` for unsafe code. Both security checks also run every week.
+
+The steps are in `.github/workflows/`.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how we work together.
